@@ -6,6 +6,7 @@ For Testing:
 
 Create a File swarm.json:
 
+<pre><code>
 {
     "app_name": "helloworld",
     "services": [
@@ -23,6 +24,7 @@ Create a File swarm.json:
         }
     ]
 }
+</code></pre>
 
 Create a File swarm.conf With:
 
