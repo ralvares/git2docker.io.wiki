@@ -6,7 +6,7 @@ For Testing:
 
 Create a File swarm.json:
 
-`{
+{
     "app_name": "helloworld",
     "services": [
         {
@@ -22,16 +22,16 @@ Create a File swarm.json:
             ]
         }
     ]
-}`
+}
 
 Create a File swarm.conf With:
 
-`login=user
+login=user
 password=xxxxx
 mail=user@mail.com
 state=build
 ports=8080
-name=helloworld`
+name=helloworld
 
 And Run git2docker.io 
 
