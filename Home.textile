@@ -27,13 +27,13 @@ Create a swarm.json file:
 
 <pre><code>
 {
-    "app_name": "helloworld",
+    "app_name": "python",
     "services": [
         {
-            "service_name": "helloworld-service",
+            "service_name": "python-service",
             "components": [
                 {
-                    "component_name": "helloworld-component",
+                    "component_name": "python-component",
                     "image": "python:3",
                     "args": ["sh", "-c", "echo \"Hello from Giant Swarm. \\o/\" > index.html && python -u -m http.server"],
                     "ports": [8000],
@@ -52,7 +52,7 @@ password=xxxxx
 mail=user@mail.com
 state=build
 ports=8000
-name=helloworld
+name=python
 
 And 
 <pre><code>
