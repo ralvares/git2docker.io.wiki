@@ -12,7 +12,7 @@ Install:
 #make install
 
 Testing.
-
+<pre><code>
 #ssh user@XXX.XXX.XX.X "git init --bare python.git"
 user@XXX.XXX.XX.X's password: 
 
@@ -22,7 +22,7 @@ Initialized empty Git repository in /home/user/python.git/
 #cd python
 #git init
 #git remote add deploy user@XXX.XXX.XX.X:python.git
-
+</pre></code>
 Create a swarm.json file:
 
 <pre><code>
@@ -55,7 +55,7 @@ ports=8000
 name=helloworld
 
 And 
-
+<pre><code>
 #git push deploy master
-
+</pre></code>
 This is a simple binary to integrate with a Git Server.
