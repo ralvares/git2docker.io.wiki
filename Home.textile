@@ -46,14 +46,14 @@ Create a swarm.json file:
 </code></pre>
 
 Create a File swarm.conf:
-<code><pre>
+
 login=user
 password=xxxxx
 mail=user@mail.com
 state=build
 ports=8000
 name=helloworld
-</code></pre>
+
 And 
 <pre><code>
 #git push deploy master
