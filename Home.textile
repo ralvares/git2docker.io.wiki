@@ -10,7 +10,7 @@ Install:
 #cd git2docker.io
 #make
 #make install
-</pre></code>
+</code></pre>
 
 Testing.
 <pre><code>
@@ -22,7 +22,7 @@ Initialized empty Git repository in /home/user/python.git/
 #cd python
 #git init
 #git remote add deploy user@XXX.XXX.XX.X:python.git
-</pre></code>
+</code></pre>
 Create a swarm.json file:
 
 <pre><code>
