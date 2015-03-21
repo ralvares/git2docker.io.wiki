@@ -5,17 +5,17 @@ This Version just deploy a simple application to GiantSwarm.io.
 Running: Centos7
 
 Install:
-
+<pre><code>
 #git clone https://github.com/cooltrick/git2docker.io.git 
 #cd git2docker.io
 #make
 #make install
+</pre></code>
 
 Testing.
 <pre><code>
 #ssh user@XXX.XXX.XX.X "git init --bare python.git"
 user@XXX.XXX.XX.X's password: 
-
 Initialized empty Git repository in /home/user/python.git/
 
 #mkdir python
@@ -57,5 +57,5 @@ name=helloworld
 And 
 <pre><code>
 #git push deploy master
-</pre></code>
+</code></pre>
 This is a simple binary to integrate with a Git Server.
