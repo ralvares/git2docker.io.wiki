@@ -1,10 +1,29 @@
 Welcome to the git2docker.io wiki!
- 
+
 This Version just deploy a simple application to GiantSwarm.io.
 
-For Testing:
+Running: Centos7
 
-Create a File swarm.json:
+Install:
+
+#git clone https://github.com/cooltrick/git2docker.io.git 
+#cd git2docker.io
+#make
+#make install
+
+Testing.
+
+#ssh user@XXX.XXX.XX.X "git init --bare python.git"
+user@XXX.XXX.XX.X's password: 
+
+Initialized empty Git repository in /home/user/python.git/
+
+#mkdir python
+#cd python
+#git init
+#git remote add deploy user@XXX.XXX.XX.X:python.git
+
+Create a swarm.json file:
 
 <pre><code>
 {
@@ -18,7 +37,7 @@ Create a File swarm.json:
                     "image": "python:3",
                     "args": ["sh", "-c", "echo \"Hello from Giant Swarm. \\o/\" > index.html && python -u -m http.server"],
                     "ports": [8000],
-                    "domains": {"helloworld-git2docker.gigantic.io": 8000}
+                    "domains": {"helloworld-python.gigantic.io": 8000}
                 }
             ]
         }
@@ -32,9 +51,11 @@ login=user
 password=xxxxx
 mail=user@mail.com
 state=build
-ports=8080
+ports=8000
 name=helloworld
 
-And Run git2docker.io 
+And 
+
+#git push deploy master
 
 This is a simple binary to integrate with a Git Server.
