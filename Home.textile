@@ -56,6 +56,8 @@ name=python
 
 And 
 <pre><code>
+#git add *
+#git commit -m"Deploy"
 #git push deploy master
 </code></pre>
 This is a simple binary to integrate with a Git Server.
